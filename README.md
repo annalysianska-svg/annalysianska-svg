@@ -1,16 +1,17 @@
-## Hi there 👋
+# Anna Lysianska
+Hello, I am an Economics major with an already completed Political Science degree from York University. I am interested in research in applying econometrics, macroeconomic modelling, policy analysis, and data work using R, Python, SAS, and Excel. I am passionate about transforming personal and professional experiences in judicial, healthcare, and emergency settings into projects. 
 
-<!--
-**annalysianska-svg/annalysianska-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
+I work on projects that combine quantitative analysis, policy research, and clear written conclusions with visuals. My portfolio includes macroeconomic modelling, financial estimations through regressions, data cleaning to visualise sentiment analysis in Python, and policy research in migration and law.
 
-Here are some ideas to get you started:
+## Tools
+Python, R, SaS, Excel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+- Ontario Potential Output Growth model with Scenario Analysis
+- UK voting sentiment analysis in Python
+- Financial modeling
+- Policy analysis
+
+## Currently building
+A project portfolio combining code, research, and writing samples in one place.
