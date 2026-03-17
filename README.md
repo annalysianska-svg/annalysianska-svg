@@ -11,7 +11,7 @@ Python, R, SaS, Excel
 - Ontario Potential Output Growth model with Scenario Analysis
 - UK voting sentiment analysis in Python
 - Financial modeling
-- Policy analysis
+- Policy analysis on migration and law
 
-## Currently building
-A project portfolio combining code, research, and writing samples in one place.
+## Contact Me
+Feel free to email me at annalysianska@gmail.com or connect with me on [LinkedIn](https://www.linkedin.com/in/anna-lysianska)
